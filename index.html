@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+    body {
+      background-color: #ffffff;
+      color: #111;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px 15px;
+    }
+
+    h1 {color:#0077ff;font-size:22px;margin-top:35px;text-transform:uppercase;}
+    p {font-size:15px;margin:8px 0;}
+
+    .timer {font-size:18px;margin-top:10px;font-weight:bold;color:#ff6600;}
+
+    .profile {display:flex;justify-content:center;align-items:center;margin:18px 0;}
+    .profile img {
+      width:160px;height:160px;border-radius:50%;object-fit:cover;
+      border:3px solid #0077ff;box-shadow:0 0 15px rgba(0,119,255,0.3);
+      transition:.3s;
+    }
+    .profile img:hover {transform:scale(1.05);}
+
+    .view-btn {
+      display:inline-block;padding:12px 28px;background:linear-gradient(45deg,#0077ff,#00c6ff);
+      color:#fff;border-radius:30px;font-weight:600;text-decoration:none;margin-top:10px;
+      transition:.3s;
+    }
+    .view-btn:hover {transform:scale(1.05);box-shadow:0 4px 12px rgba(0,119,255,0.4);}
+
+    h2 {color:#0077ff;margin-top:8px;font-size:18px;}
+    .footer {font-size:13px;margin-top:15px;opacity:0.8;}
+
+    .disclaimer {
+      background:#f7f7f7;color:#555;font-size:12px;text-align:center;
+      padding:8px 10px;border-top:1px solid #ddd;margin-top:15px;
+      line-height:1.45;border-radius:8px 8px 0 0;
+    }
+
+    .disclaimer strong {color:#222;}
+
+    .footer-links {
+      font-size:13px;display:flex;justify-content:center;align-items:center;
+      gap:4px;padding:5px 0 10px;background:#f7f7f7;border-radius:0 0 8px 8px;
+    }
+
+    .footer-links a {
+      color:#0077ff;text-decoration:none;transition:.3s;
+    }
+    .footer-links a:hover {text-decoration:underline;}
+
+    .footer-links span {color:#0077ff;font-weight:500;margin:0 2px;}
+
+    @media (max-width:600px){
+      h1{font-size:18px;margin-top:25px;}
+      p{font-size:14px;}
+      .profile img{width:120px;height:120px;}
+      .view-btn{padding:10px 22px;font-size:14px;}
+      h2{font-size:16px;}
+      .footer{font-size:12px;}
+
+      .disclaimer{font-size:11px;padding:6px;margin-top:-30px;}
+      .footer-links{font-size:12px;padding:2px 0 6px;}
+    }
+  </style>
+
+</head>
+
+<body>
+
+<main>
+<h1>HAJI SHOAIB KHAN</h1>
+<p>💰Dominate the Market. Rule the Game 🎯</p>
+
+<div class="timer"><span id="countdown">5</span> SECONDS</div>
+
+<div class="profile">
+  <img src="https://oneononeexperts.site/wp-content/uploads/2025/12/yess.jpeg" alt="Trading Logo" />
+</div>
+
+<h2>90,000 Subscribers</h2>
+<p>✅ Turning Market Moves into Opportunities</p>
+
+<a href="https://t.me/+EDJjjXVjso4zMDc1" class="view-btn">JOIN NOW FOR FREE</a>
+
+</main>
+
+<section class="disclaimer">
+<strong>Disclaimer:</strong> This is for educational & informational purposes only. 
+Trading involves risk. Do your own research and trade responsibly.
+</section>
+
+<div class="footer-links">
+  <a href="https://t.me/+EDJjjXVjso4zMDc1">Privacy Policy</a>
+  <span>|</span>
+  <a href="https://t.me/+EDJjjXVjso4zMDc1">Contact Us</a>
+</div>
+
+<!-- Local 1x1 tracking pixel and a tiny fetch to simulate pixel hit -->
+<img src="/pixel.png" alt="" style="display:none;width:1px;height:1px;" aria-hidden="true">
+<script>
+let countdown=5;
+setInterval(()=>{
+  document.getElementById("countdown").innerText=countdown;
+  countdown--;
+},1000);
+
+// Simple pixel hit with timestamp to avoid caching
+(function(){ 
+  var img = new Image(1,1);
+  img.src = '/pixel.png?ts=' + Date.now();
+  img.alt = '';
+  img.style.display = 'none';
+  document.body.appendChild(img);
+})();
+</script>
+
+</body>
+</html>
